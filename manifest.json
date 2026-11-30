@@ -1,0 +1,7 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Ad Skipper",
+  "version": "1.0.0",
+  "description": "Clicks YouTube Skip ad as soon as it appears; mutes and fast-forwards unskippable ads.",
+  "content_scripts": [{ "matches": ["*://*.youtube.com/*"], "js": ["skip.js"], "run_at": "document_idle", "all_frames": false }]
+}
